@@ -4,3 +4,6 @@
 
 :root { color-scheme: light dark; }
 body { @apply min-h-dvh bg-white text-slate-900 dark:bg-slate-950 dark:text-slate-100; }
+
+/* برای حالت فارسی */
+.rtl { direction: rtl; }

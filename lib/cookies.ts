@@ -22,7 +22,7 @@ export async function writeBookmarks(ids: number[]) {
   const token = await new SignJWT({ ids })
     .setProtectedHeader({ alg: "HS256" })
     .setIssuedAt()
-    .setExpirationTime("365d") 
+    .setExpirationTime("7d") 
     .sign(secret);
 
   const jar = await cookies();
